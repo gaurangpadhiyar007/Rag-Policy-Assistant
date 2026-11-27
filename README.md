@@ -6,6 +6,10 @@ Employees ask in plain language ("How many leave days can I carry forward?"). Th
 
 ## How it works
 
+![RAG Policy Assistant architecture](architecture.svg)
+
+In short:
+
 ```
 Policies (PDF, DOCX, DOC, Markdown, scanned PDFs)
   → section-aware chunking → embeddings → index
