@@ -1,8 +1,22 @@
-# Policy Assistant
+# RAG Policy Assistant: Cited Answers from Company Policies
 
-**An AI assistant that answers employees' questions from the company's own policy documents, with the controls HR, IT and leadership need to run it.**
+**A retrieval-augmented generation (RAG) system over a company's own policy documents, with the controls HR, IT and leadership need to run it.**
 
-Employees ask in plain language ("How many leave days can I carry forward?") and get an answer drawn only from the official, currently published policies for their region, with links to the exact source. Policy owners upload, test and publish documents; admins see what people ask, where the policies have gaps, and what it costs.
+Employees ask in plain language ("How many leave days can I carry forward?"). The system retrieves the relevant passages from the official, currently published policies for their region, and Claude writes an answer grounded only in those passages, with links to the exact source. Policy owners upload, test and publish documents; admins see what people ask, where the policies have gaps, and what it costs.
+
+## How it works
+
+```
+Policies (PDF, DOCX, DOC, Markdown, scanned PDFs)
+  → section-aware chunking → embeddings → index
+Question
+  → follow-up rewritten as a standalone question
+  → hybrid retrieval: semantic (embeddings) + keyword (BM25), merged with Reciprocal Rank Fusion
+  → filtered to policies that are published, in effect today and apply to the asker's region
+  → verified answer or answer cache hit? → instant answer, no LLM call
+  → otherwise Claude answers from the retrieved passages only, with citations
+  → no supporting passage? → says so and offers escalation instead of guessing
+```
 
 > **Note:** this repository is a public showcase of the features and screenshots only. The source code is in a private repository.
 >
@@ -14,8 +28,8 @@ Employees ask in plain language ("How many leave days can I carry forward?") and
 
 ## Highlights
 
-- **Answers come only from your documents.** Retrieval-augmented generation over PDF, DOCX, DOC and Markdown policies, answered by Claude (Anthropic). If the policies don't cover a question, the assistant says so instead of guessing.
-- **Hybrid search.** Semantic search (embeddings) plus keyword search (BM25), merged with Reciprocal Rank Fusion, so it catches both paraphrases and exact terms like "EL" or "Section 4.2".
+- **Grounded, cited answers.** Every answer is generated only from passages retrieved from your PDF, DOCX, DOC and Markdown policies, and cites them. If the retrieved passages don't cover a question, the system says so instead of guessing.
+- **Hybrid retrieval.** Semantic search (embeddings) plus keyword search (BM25), merged with Reciprocal Rank Fusion, so it catches both paraphrases and exact terms like "EL" or "Section 4.2".
 - **Right policy for the right person.** Answers use only policies that are published, in effect today, and apply to the asker's region (e.g. India vs US vs UK).
 - **Draft → test → publish workflow** with version history, AI-generated "what changed" summaries, and acknowledgement tracking.
 - **Gets better over time.** Verified answers, an answer cache, a gap report of unanswered topics, and escalation to the department that owns the policy.
@@ -26,7 +40,7 @@ Employees ask in plain language ("How many leave days can I carry forward?") and
 ## For employees
 
 ### Ask in your own words
-A clean chat with suggested questions (the ones HR has verified), saved conversations and follow-up questions that keep context.
+A chat interface on top of the RAG pipeline, with suggested questions (the ones HR has verified), saved conversations and follow-up questions that keep context.
 
 ![Chat welcome screen](screenshots/02-chat-welcome.png)
 
@@ -140,7 +154,9 @@ Every question with its answer, sources, rating and status (filter, search, expo
 
 ## Built with
 
-Node.js · Express · SQLite · Claude (Anthropic) for answers, change summaries, OCR and gap analysis · Voyage AI embeddings (hosted API or a local model with no key needed) · hybrid semantic + BM25 retrieval · vanilla HTML/CSS/JS front end · PM2
+- **RAG pipeline:** section-aware chunking · Voyage AI embeddings (hosted API or a local model with no key needed) · hybrid semantic + BM25 retrieval with Reciprocal Rank Fusion · strict similarity-based answer cache
+- **LLM:** Claude (Anthropic) for grounded answers, follow-up rewriting, version change summaries, OCR of scanned PDFs and gap-report topic naming
+- **App:** Node.js · Express · SQLite · vanilla HTML/CSS/JS front end · PM2
 
 ---
 
