@@ -1,0 +1,211 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1296" viewBox="0 0 1600 1296" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">
+<defs><marker id="a64748b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker><marker id="a2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="a7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ad97706" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d97706"/></marker><marker id="a059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ae11d48" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e11d48"/></marker><marker id="a4f46e5" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4f46e5"/></marker></defs>
+<rect width="1600" height="1296" rx="20" fill="#ffffff"/>
+<text x="40" y="52" font-size="26" font-weight="800" fill="#0f172a" text-anchor="start">RAG Policy Assistant: system architecture</text>
+<text x="40" y="78" font-size="14.5" font-weight="400" fill="#475569" text-anchor="start">Retrieval-augmented generation over company policies · hybrid search · grounded, cited answers · enterprise access control</text>
+<rect x="40" y="104" width="1520" height="104" rx="16" fill="#f1f5f9" stroke="#475569" stroke-width="2"/>
+<rect x="40" y="104" width="1520" height="40" rx="16" fill="#475569"/>
+<rect x="40" y="128" width="1520" height="16" fill="#475569"/>
+<text x="58" y="130" font-size="16" font-weight="700" fill="#ffffff" text-anchor="start">Clients</text>
+<text x="1542" y="130" font-size="12.5" font-weight="500" fill="#ffffff" text-anchor="end">vanilla HTML/CSS/JS · Server-Sent Events streaming</text>
+<rect x="58" y="156" width="486" height="42" rx="9" fill="#ffffff" stroke="#475569" stroke-width="1.3"/>
+<text x="72" y="174.0" font-size="14" font-weight="650" fill="#0f172a" text-anchor="start">Employee chat</text>
+<text x="72" y="191.0" font-size="12" font-weight="400" fill="#475569" text-anchor="start">saved chats · sources · Ask HR · acknowledgements</text>
+<rect x="559" y="156" width="486" height="42" rx="9" fill="#ffffff" stroke="#475569" stroke-width="1.3"/>
+<text x="573" y="174.0" font-size="14" font-weight="650" fill="#0f172a" text-anchor="start">Admin console</text>
+<text x="573" y="191.0" font-size="12" font-weight="400" fill="#475569" text-anchor="start">dashboard · policies · inbox · analytics · roles</text>
+<rect x="1060" y="156" width="486" height="42" rx="9" fill="#ffffff" stroke="#475569" stroke-width="1.3"/>
+<text x="1074" y="174.0" font-size="14" font-weight="650" fill="#0f172a" text-anchor="start">Sign-in &amp; security</text>
+<text x="1074" y="191.0" font-size="12" font-weight="400" fill="#475569" text-anchor="start">password + TOTP two-step · session management</text>
+<path d="M800,208 L800,238" stroke="#4f46e5" stroke-width="1.8" fill="none" marker-end="url(#a4f46e5)"/>
+<text x="812" y="227.0" font-size="12" font-weight="600" fill="#4f46e5" text-anchor="start">HTTPS · JSON · SSE</text>
+<rect x="40" y="240" width="1520" height="104" rx="16" fill="#eef2ff" stroke="#4f46e5" stroke-width="2"/>
+<rect x="40" y="240" width="1520" height="40" rx="16" fill="#4f46e5"/>
+<rect x="40" y="264" width="1520" height="16" fill="#4f46e5"/>
+<text x="58" y="266" font-size="16" font-weight="700" fill="#ffffff" text-anchor="start">Express API (Node.js 22)</text>
+<text x="1542" y="266" font-size="12.5" font-weight="500" fill="#ffffff" text-anchor="end">every request passes these layers</text>
+<rect x="58" y="292" width="362" height="42" rx="9" fill="#ffffff" stroke="#4f46e5" stroke-width="1.3"/>
+<text x="72" y="310.0" font-size="14" font-weight="650" fill="#312e81" text-anchor="start">Authentication</text>
+<text x="72" y="327.0" font-size="12" font-weight="400" fill="#475569" text-anchor="start">scrypt · HMAC-signed sessions · MFA</text>
+<rect x="430" y="292" width="362" height="42" rx="9" fill="#ffffff" stroke="#4f46e5" stroke-width="1.3"/>
+<text x="444" y="310.0" font-size="14" font-weight="650" fill="#312e81" text-anchor="start">Role-based access</text>
+<text x="444" y="327.0" font-size="12" font-weight="400" fill="#475569" text-anchor="start">role tree · 16 permissions · departments</text>
+<rect x="802" y="292" width="362" height="42" rx="9" fill="#ffffff" stroke="#4f46e5" stroke-width="1.3"/>
+<text x="816" y="310.0" font-size="14" font-weight="650" fill="#312e81" text-anchor="start">Rate &amp; token limits</text>
+<text x="816" y="327.0" font-size="12" font-weight="400" fill="#475569" text-anchor="start">per minute · rolling-24h LLM budgets</text>
+<rect x="1174" y="292" width="362" height="42" rx="9" fill="#ffffff" stroke="#4f46e5" stroke-width="1.3"/>
+<text x="1188" y="310.0" font-size="14" font-weight="650" fill="#312e81" text-anchor="start">Audit log</text>
+<text x="1188" y="327.0" font-size="12" font-weight="400" fill="#475569" text-anchor="start">sign-ins · changes · questions · exports</text>
+<path d="M400,344 L400,378" stroke="#2563eb" stroke-width="1.8" fill="none" marker-end="url(#a2563eb)"/>
+<text x="412" y="365.0" font-size="12" font-weight="600" fill="#2563eb" text-anchor="start">upload (multipart)</text>
+<path d="M1200,344 L1200,378" stroke="#7c3aed" stroke-width="1.8" fill="none" marker-end="url(#a7c3aed)"/>
+<text x="1212" y="365.0" font-size="12" font-weight="600" fill="#7c3aed" text-anchor="start">ask (streamed answer)</text>
+<rect x="40" y="380" width="740" height="500" rx="16" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+<rect x="40" y="380" width="740" height="40" rx="16" fill="#2563eb"/>
+<rect x="40" y="404" width="740" height="16" fill="#2563eb"/>
+<text x="58" y="406" font-size="16" font-weight="700" fill="#ffffff" text-anchor="start">Ingestion pipeline</text>
+<text x="762" y="406" font-size="12.5" font-weight="500" fill="#ffffff" text-anchor="end">background job queue</text>
+<rect x="58" y="436" width="704" height="50" rx="9" fill="#ffffff" stroke="#2563eb" stroke-width="1.3"/>
+<circle cx="76" cy="461.0" r="11" fill="#2563eb"/>
+<text x="76" y="465.5" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">1</text>
+<text x="96" y="458.0" font-size="14" font-weight="650" fill="#1e3a8a" text-anchor="start">Upload &amp; queue</text>
+<text x="96" y="475.0" font-size="12" font-weight="400" fill="#475569" text-anchor="start">returns 202 at once · files indexed one at a time with progress</text>
+<path d="M400,486 L400,497" stroke="#2563eb" stroke-width="1.4" fill="none" marker-end="url(#a2563eb)"/>
+<rect x="58" y="498" width="704" height="50" rx="9" fill="#ffffff" stroke="#2563eb" stroke-width="1.3"/>
+<circle cx="76" cy="523.0" r="11" fill="#2563eb"/>
+<text x="76" y="527.5" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">2</text>
+<text x="96" y="520.0" font-size="14" font-weight="650" fill="#1e3a8a" text-anchor="start">Parse documents</text>
+<text x="96" y="537.0" font-size="12" font-weight="400" fill="#475569" text-anchor="start">PDF (page numbers) · DOCX · DOC · Markdown · TXT</text>
+<path d="M400,548 L400,559" stroke="#2563eb" stroke-width="1.4" fill="none" marker-end="url(#a2563eb)"/>
+<rect x="58" y="560" width="704" height="50" rx="9" fill="#ffffff" stroke="#2563eb" stroke-width="1.3"/>
+<circle cx="76" cy="585.0" r="11" fill="#2563eb"/>
+<text x="76" y="589.5" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">3</text>
+<text x="96" y="582.0" font-size="14" font-weight="650" fill="#1e3a8a" text-anchor="start">OCR scanned pages</text>
+<text x="96" y="599.0" font-size="12" font-weight="400" fill="#475569" text-anchor="start">pages with no text layer transcribed by Claude</text>
+<path d="M400,610 L400,621" stroke="#2563eb" stroke-width="1.4" fill="none" marker-end="url(#a2563eb)"/>
+<rect x="58" y="622" width="704" height="50" rx="9" fill="#ffffff" stroke="#2563eb" stroke-width="1.3"/>
+<circle cx="76" cy="647.0" r="11" fill="#2563eb"/>
+<text x="76" y="651.5" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">4</text>
+<text x="96" y="644.0" font-size="14" font-weight="650" fill="#1e3a8a" text-anchor="start">Section-aware chunking</text>
+<text x="96" y="661.0" font-size="12" font-weight="400" fill="#475569" text-anchor="start">heading-aware split, then recursive split with overlap</text>
+<path d="M400,672 L400,683" stroke="#2563eb" stroke-width="1.4" fill="none" marker-end="url(#a2563eb)"/>
+<rect x="58" y="684" width="704" height="50" rx="9" fill="#ffffff" stroke="#2563eb" stroke-width="1.3"/>
+<circle cx="76" cy="709.0" r="11" fill="#2563eb"/>
+<text x="76" y="713.5" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">5</text>
+<text x="96" y="706.0" font-size="14" font-weight="650" fill="#1e3a8a" text-anchor="start">Embed</text>
+<text x="96" y="723.0" font-size="12" font-weight="400" fill="#475569" text-anchor="start">Voyage API, or local model in a worker thread (no API key)</text>
+<path d="M400,734 L400,745" stroke="#2563eb" stroke-width="1.4" fill="none" marker-end="url(#a2563eb)"/>
+<rect x="58" y="746" width="704" height="50" rx="9" fill="#ffffff" stroke="#2563eb" stroke-width="1.3"/>
+<circle cx="76" cy="771.0" r="11" fill="#2563eb"/>
+<text x="76" y="775.5" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">6</text>
+<text x="96" y="768.0" font-size="14" font-weight="650" fill="#1e3a8a" text-anchor="start">Index &amp; version</text>
+<text x="96" y="785.0" font-size="12" font-weight="400" fill="#475569" text-anchor="start">vectors + BM25 index · v1 → v2 · draft / published</text>
+<path d="M400,796 L400,807" stroke="#2563eb" stroke-width="1.4" fill="none" marker-end="url(#a2563eb)"/>
+<rect x="58" y="808" width="704" height="50" rx="9" fill="#ffffff" stroke="#2563eb" stroke-width="1.3"/>
+<circle cx="76" cy="833.0" r="11" fill="#2563eb"/>
+<text x="76" y="837.5" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">7</text>
+<text x="96" y="830.0" font-size="14" font-weight="650" fill="#1e3a8a" text-anchor="start">“What changed” summary</text>
+<text x="96" y="847.0" font-size="12" font-weight="400" fill="#475569" text-anchor="start">Claude diffs a new version against the published one</text>
+<rect x="820" y="380" width="740" height="500" rx="16" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
+<rect x="820" y="380" width="740" height="40" rx="16" fill="#7c3aed"/>
+<rect x="820" y="404" width="740" height="16" fill="#7c3aed"/>
+<text x="838" y="406" font-size="16" font-weight="700" fill="#ffffff" text-anchor="start">Query pipeline (RAG)</text>
+<text x="1542" y="406" font-size="12.5" font-weight="500" fill="#ffffff" text-anchor="end">per question</text>
+<rect x="838" y="436" width="704" height="44" rx="9" fill="#ffffff" stroke="#7c3aed" stroke-width="1.3"/>
+<circle cx="856" cy="458.0" r="11" fill="#7c3aed"/>
+<text x="856" y="462.5" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">1</text>
+<text x="876" y="455.0" font-size="14" font-weight="650" fill="#4c1d95" text-anchor="start">Follow-up rewrite</text>
+<text x="876" y="472.0" font-size="12" font-weight="400" fill="#475569" text-anchor="start">Claude turns “and for contractors?” into a standalone question</text>
+<rect x="838" y="489" width="704" height="44" rx="9" fill="#ffffff" stroke="#7c3aed" stroke-width="1.3"/>
+<circle cx="856" cy="511.0" r="11" fill="#7c3aed"/>
+<text x="856" y="515.5" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">2</text>
+<text x="876" y="508.0" font-size="14" font-weight="650" fill="#4c1d95" text-anchor="start">Verified answer match</text>
+<text x="876" y="525.0" font-size="12" font-weight="400" fill="#475569" text-anchor="start">approved answer for the same question → instant, no LLM call</text>
+<rect x="838" y="542" width="704" height="74" rx="9" fill="#ffffff" stroke="#7c3aed" stroke-width="1.3"/>
+<circle cx="856" cy="562" r="11" fill="#7c3aed"/>
+<text x="856" y="566.5" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">3</text>
+<text x="876" y="567" font-size="14" font-weight="650" fill="#4c1d95" text-anchor="start">Hybrid retrieval</text>
+<text x="1010" y="567" font-size="12" font-weight="400" fill="#475569" text-anchor="start">top-k passages for the question</text>
+<rect x="876" y="580" width="262" height="28" rx="14.0" fill="#ffffff" stroke="#7c3aed" stroke-width="1.1"/>
+<text x="1007.0" y="598.5" font-size="12.5" font-weight="600" fill="#4c1d95" text-anchor="middle">Semantic: cosine on embeddings</text>
+<text x="1151" y="599" font-size="16" font-weight="700" fill="#7c3aed" text-anchor="middle">+</text>
+<rect x="1164" y="580" width="140" height="28" rx="14.0" fill="#ffffff" stroke="#7c3aed" stroke-width="1.1"/>
+<text x="1234.0" y="598.5" font-size="12.5" font-weight="600" fill="#4c1d95" text-anchor="middle">Keyword: BM25</text>
+<rect x="1330" y="580" width="194" height="28" rx="14.0" fill="#ffffff" stroke="#7c3aed" stroke-width="1.1"/>
+<text x="1427.0" y="598.5" font-size="12.5" font-weight="600" fill="#4c1d95" text-anchor="middle">Reciprocal Rank Fusion</text>
+<path d="M1306,594 L1327,594" stroke="#7c3aed" stroke-width="1.4" fill="none" marker-end="url(#a7c3aed)"/>
+<rect x="838" y="625" width="704" height="44" rx="9" fill="#ffffff" stroke="#7c3aed" stroke-width="1.3"/>
+<circle cx="856" cy="647.0" r="11" fill="#7c3aed"/>
+<text x="856" y="651.5" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">4</text>
+<text x="876" y="644.0" font-size="14" font-weight="650" fill="#4c1d95" text-anchor="start">Policy scope filter</text>
+<text x="876" y="661.0" font-size="12" font-weight="400" fill="#475569" text-anchor="start">published · in effect today · asker’s region · latest version</text>
+<rect x="838" y="678" width="704" height="44" rx="9" fill="#ffffff" stroke="#7c3aed" stroke-width="1.3"/>
+<circle cx="856" cy="700.0" r="11" fill="#7c3aed"/>
+<text x="856" y="704.5" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">5</text>
+<text x="876" y="697.0" font-size="14" font-weight="650" fill="#4c1d95" text-anchor="start">Answer cache</text>
+<text x="876" y="714.0" font-size="12" font-weight="400" fill="#475569" text-anchor="start">same scope + same evidence + no differing key term → reuse</text>
+<rect x="838" y="731" width="704" height="44" rx="9" fill="#ffffff" stroke="#7c3aed" stroke-width="1.3"/>
+<circle cx="856" cy="753.0" r="11" fill="#7c3aed"/>
+<text x="856" y="757.5" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">6</text>
+<text x="876" y="750.0" font-size="14" font-weight="650" fill="#4c1d95" text-anchor="start">Grounded generation</text>
+<text x="876" y="767.0" font-size="12" font-weight="400" fill="#475569" text-anchor="start">Claude answers from retrieved passages only, with citations</text>
+<rect x="838" y="784" width="704" height="44" rx="9" fill="#ffffff" stroke="#7c3aed" stroke-width="1.3"/>
+<circle cx="856" cy="806.0" r="11" fill="#7c3aed"/>
+<text x="856" y="810.5" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">7</text>
+<text x="876" y="803.0" font-size="14" font-weight="650" fill="#4c1d95" text-anchor="start">“Not found” guard</text>
+<text x="876" y="820.0" font-size="12" font-weight="400" fill="#475569" text-anchor="start">no supporting passage → says so, logs it, offers Ask HR</text>
+<path d="M1190,480 L1190,488" stroke="#7c3aed" stroke-width="1.4" fill="none" marker-end="url(#a7c3aed)"/>
+<path d="M1190,533 L1190,541" stroke="#7c3aed" stroke-width="1.4" fill="none" marker-end="url(#a7c3aed)"/>
+<path d="M1190,616 L1190,624" stroke="#7c3aed" stroke-width="1.4" fill="none" marker-end="url(#a7c3aed)"/>
+<path d="M1190,669 L1190,677" stroke="#7c3aed" stroke-width="1.4" fill="none" marker-end="url(#a7c3aed)"/>
+<path d="M1190,722 L1190,730" stroke="#7c3aed" stroke-width="1.4" fill="none" marker-end="url(#a7c3aed)"/>
+<path d="M1190,775 L1190,783" stroke="#7c3aed" stroke-width="1.4" fill="none" marker-end="url(#a7c3aed)"/>
+<rect x="40" y="920" width="1000" height="170" rx="16" fill="#fffbeb" stroke="#d97706" stroke-width="2"/>
+<rect x="40" y="920" width="1000" height="40" rx="16" fill="#d97706"/>
+<rect x="40" y="944" width="1000" height="16" fill="#d97706"/>
+<text x="58" y="946" font-size="16" font-weight="700" fill="#ffffff" text-anchor="start">Data layer: SQLite (WAL), single file</text>
+<text x="1022" y="946" font-size="12.5" font-weight="500" fill="#ffffff" text-anchor="end">in-memory search copy · daily backups · retention</text>
+<rect x="58" y="976" width="179.9" height="28" rx="14.0" fill="#ffffff" stroke="#d97706" stroke-width="1.1"/>
+<text x="147.95" y="994.5" font-size="12.5" font-weight="600" fill="#78350f" text-anchor="middle">policies &amp; versions</text>
+<rect x="247.9" y="976" width="139.39999999999998" height="28" rx="14.0" fill="#ffffff" stroke="#d97706" stroke-width="1.1"/>
+<text x="317.6" y="994.5" font-size="12.5" font-weight="600" fill="#78350f" text-anchor="middle">original files</text>
+<rect x="397.29999999999995" y="976" width="179.9" height="28" rx="14.0" fill="#ffffff" stroke="#d97706" stroke-width="1.1"/>
+<text x="487.24999999999994" y="994.5" font-size="12.5" font-weight="600" fill="#78350f" text-anchor="middle">chunks + embeddings</text>
+<rect x="587.1999999999999" y="976" width="212.29999999999998" height="28" rx="14.0" fill="#ffffff" stroke="#d97706" stroke-width="1.1"/>
+<text x="693.3499999999999" y="994.5" font-size="12.5" font-weight="600" fill="#78350f" text-anchor="middle">users · roles · regions</text>
+<rect x="809.4999999999999" y="976" width="139.39999999999998" height="28" rx="14.0" fill="#ffffff" stroke="#d97706" stroke-width="1.1"/>
+<text x="879.1999999999998" y="994.5" font-size="12.5" font-weight="600" fill="#78350f" text-anchor="middle">sessions · MFA</text>
+<rect x="58" y="1014" width="123.19999999999999" height="28" rx="14.0" fill="#ffffff" stroke="#d97706" stroke-width="1.1"/>
+<text x="119.6" y="1032.5" font-size="12.5" font-weight="600" fill="#78350f" text-anchor="middle">question log</text>
+<rect x="191.2" y="1014" width="123.19999999999999" height="28" rx="14.0" fill="#ffffff" stroke="#d97706" stroke-width="1.1"/>
+<text x="252.79999999999998" y="1032.5" font-size="12.5" font-weight="600" fill="#78350f" text-anchor="middle">answer cache</text>
+<rect x="324.4" y="1014" width="155.6" height="28" rx="14.0" fill="#ffffff" stroke="#d97706" stroke-width="1.1"/>
+<text x="402.2" y="1032.5" font-size="12.5" font-weight="600" fill="#78350f" text-anchor="middle">verified answers</text>
+<rect x="490.0" y="1014" width="115.1" height="28" rx="14.0" fill="#ffffff" stroke="#d97706" stroke-width="1.1"/>
+<text x="547.55" y="1032.5" font-size="12.5" font-weight="600" fill="#78350f" text-anchor="middle">escalations</text>
+<rect x="615.1" y="1014" width="155.6" height="28" rx="14.0" fill="#ffffff" stroke="#d97706" stroke-width="1.1"/>
+<text x="692.9" y="1032.5" font-size="12.5" font-weight="600" fill="#78350f" text-anchor="middle">acknowledgements</text>
+<rect x="780.7" y="1014" width="90.8" height="28" rx="14.0" fill="#ffffff" stroke="#d97706" stroke-width="1.1"/>
+<text x="826.1" y="1032.5" font-size="12.5" font-weight="600" fill="#78350f" text-anchor="middle">activity</text>
+<rect x="881.5" y="1014" width="115.1" height="28" rx="14.0" fill="#ffffff" stroke="#d97706" stroke-width="1.1"/>
+<text x="939.05" y="1032.5" font-size="12.5" font-weight="600" fill="#78350f" text-anchor="middle">token usage</text>
+<text x="58" y="1076" font-size="12" font-weight="400" fill="#78350f" text-anchor="start">Search runs on an in-memory copy (vectors + BM25), updated incrementally and reloaded when another process changes the index.</text>
+<rect x="1080" y="920" width="480" height="170" rx="16" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+<rect x="1080" y="920" width="480" height="40" rx="16" fill="#059669"/>
+<rect x="1080" y="944" width="480" height="16" fill="#059669"/>
+<text x="1098" y="946" font-size="16" font-weight="700" fill="#ffffff" text-anchor="start">External AI services</text>
+<rect x="1098" y="974" width="444" height="50" rx="9" fill="#ffffff" stroke="#059669" stroke-width="1.3"/>
+<text x="1112" y="996.0" font-size="14" font-weight="650" fill="#064e3b" text-anchor="start">Anthropic Claude API</text>
+<text x="1112" y="1013.0" font-size="12" font-weight="400" fill="#475569" text-anchor="start">answers · rewrite · OCR · change diffs · gap topics · evals</text>
+<rect x="1098" y="1032" width="444" height="46" rx="9" fill="#ffffff" stroke="#059669" stroke-width="1.3"/>
+<text x="1112" y="1052.0" font-size="14" font-weight="650" fill="#064e3b" text-anchor="start">Voyage AI embeddings</text>
+<text x="1112" y="1069.0" font-size="12" font-weight="400" fill="#475569" text-anchor="start">hosted API, or local voyage-4-nano on CPU</text>
+<path d="M400,880 L400,918" stroke="#d97706" stroke-width="1.8" fill="none" marker-end="url(#ad97706)"/>
+<text x="412" y="903.0" font-size="12" font-weight="600" fill="#d97706" text-anchor="start">write</text>
+<path d="M1000,880 L1000,918" stroke="#d97706" stroke-width="1.8" fill="none" marker-end="url(#ad97706)"/>
+<text x="1012" y="903.0" font-size="12" font-weight="600" fill="#d97706" text-anchor="start">read / log</text>
+<path d="M1340,880 L1340,918" stroke="#059669" stroke-width="1.8" fill="none" marker-end="url(#a059669)" stroke-dasharray="6 5"/>
+<text x="1352" y="903.0" font-size="12" font-weight="600" fill="#059669" text-anchor="start">LLM + embedding calls</text>
+<rect x="40" y="1130" width="1520" height="104" rx="16" fill="#fff1f2" stroke="#e11d48" stroke-width="2"/>
+<rect x="40" y="1130" width="1520" height="40" rx="16" fill="#e11d48"/>
+<rect x="40" y="1154" width="1520" height="16" fill="#e11d48"/>
+<text x="58" y="1156" font-size="16" font-weight="700" fill="#ffffff" text-anchor="start">Quality &amp; feedback loop</text>
+<text x="1542" y="1156" font-size="12.5" font-weight="500" fill="#ffffff" text-anchor="end">answers improve as people use it</text>
+<rect x="58" y="1182" width="290" height="42" rx="9" fill="#ffffff" stroke="#e11d48" stroke-width="1.3"/>
+<text x="72" y="1200.0" font-size="14" font-weight="650" fill="#881337" text-anchor="start">Ratings &amp; question log</text>
+<text x="72" y="1217.0" font-size="12" font-weight="400" fill="#475569" text-anchor="start">helpful / not helpful · CSV export</text>
+<rect x="355" y="1182" width="290" height="42" rx="9" fill="#ffffff" stroke="#e11d48" stroke-width="1.3"/>
+<text x="369" y="1200.0" font-size="14" font-weight="650" fill="#881337" text-anchor="start">Ask HR escalation</text>
+<text x="369" y="1217.0" font-size="12" font-weight="400" fill="#475569" text-anchor="start">routed to the owning department</text>
+<rect x="652" y="1182" width="290" height="42" rx="9" fill="#ffffff" stroke="#e11d48" stroke-width="1.3"/>
+<text x="666" y="1200.0" font-size="14" font-weight="650" fill="#881337" text-anchor="start">Gap report</text>
+<text x="666" y="1217.0" font-size="12" font-weight="400" fill="#475569" text-anchor="start">clusters unanswered questions</text>
+<rect x="949" y="1182" width="290" height="42" rx="9" fill="#ffffff" stroke="#e11d48" stroke-width="1.3"/>
+<text x="963" y="1200.0" font-size="14" font-weight="650" fill="#881337" text-anchor="start">Test questions</text>
+<text x="963" y="1217.0" font-size="12" font-weight="400" fill="#475569" text-anchor="start">LLM-as-judge evals on drafts</text>
+<rect x="1246" y="1182" width="290" height="42" rx="9" fill="#ffffff" stroke="#e11d48" stroke-width="1.3"/>
+<text x="1260" y="1200.0" font-size="14" font-weight="650" fill="#881337" text-anchor="start">Verified answers</text>
+<text x="1260" y="1217.0" font-size="12" font-weight="400" fill="#475569" text-anchor="start">official answers, suggested Qs</text>
+<path d="M1560,1182 C1590,1120 1590,520 1562,520" stroke="#e11d48" stroke-width="1.8" fill="none" marker-end="url(#ae11d48)" stroke-dasharray="6 5"/>
+<text x="40" y="1272" font-size="13" font-weight="500" fill="#475569" text-anchor="start">Ops: Node.js 22 · PM2 process manager · automatic DB backups · self-contained test suite (node:test) with stand-in Claude and Voyage servers, no API keys needed</text>
+</svg>
